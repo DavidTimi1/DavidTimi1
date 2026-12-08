@@ -4,7 +4,7 @@
 
 ## My Skills
 
-- **Programming Languages:** Javascript, Typescript, C , Python, SQL
+- **Programming Languages:** Javascript, Typescript, C , Python, Go, SQL
 
 <br />
 
